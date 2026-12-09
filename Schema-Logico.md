@@ -435,11 +435,3 @@ Non si possono esprimere (o non conviene) nel DB e vanno nei service, con test:
 | Nuove righe solo per libri APPROVED (V17) | carrello, checkout |
 
 ---
-
-## 7. Prossimi passi
-
-1. Il gruppo rivede questo schema (soprattutto nomi e tipi: cambiarli dopo costa di più).
-2. Si scrive la migrazione Flyway iniziale (`V1__init.sql`) con tabelle, vincoli e indici, e una
-   migrazione di seed (`V2__seed.sql`) con admin, categorie, generi, schede autore e libri di esempio.
-3. Si scrivono le entità JPA, con `spring.jpa.hibernate.ddl-auto=validate`: Hibernate controlla che le
-   entità corrispondano allo schema creato da Flyway, senza modificarlo.
