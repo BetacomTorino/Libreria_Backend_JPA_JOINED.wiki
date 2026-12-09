@@ -5,7 +5,7 @@
 > l'entità partecipa all'associazione. Gli attributi sono nel dizionario dei dati (§3), per non
 > appesantire il diagramma.
 
-<img width="2528" height="1980" alt="er-concettuale" src="https://github.com/user-attachments/assets/3f8d8dba-680e-4c54-ae8a-2217e2944981" />
+<img alt="er-concettuale" src="https://github.com/user-attachments/assets/3f8d8dba-680e-4c54-ae8a-2217e2944981" />
 
 
 ---
