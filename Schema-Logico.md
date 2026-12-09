@@ -3,10 +3,6 @@
 > Versione 1.0 – deriva da `schema-concettuale.md` e da `analisi-requisiti.md` v1.2.
 > DBMS: PostgreSQL. Nessun codice SQL: le scelte qui descritte diventeranno la prima migrazione Flyway.
 
-File collegati:
-- `schema-logico.png`: diagramma delle tabelle (notazione crow's foot);
-- `schema-logico.mmd`: lo stesso diagramma in Mermaid, da incollare su mermaid.live.
-
 <img alt="schema-logico (1)" src="https://github.com/user-attachments/assets/42476670-4e1b-4599-96c1-6de5aee55ea8" />
 
 
